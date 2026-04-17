@@ -20,7 +20,12 @@ export default function RootLayout({
         )}
       >
         {children}
+        <ChatWidget />
       </body>
+    </html>
+  );
+}
+ </body>
     </html>
   );
 }
